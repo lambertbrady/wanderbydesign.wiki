@@ -1,8 +1,10 @@
 # Requirements
 ## front page 
+
 ### Critical elements
 - static map as background
 - navigation to each country's blog post
+
 ### Nice-to-have
 - country highlighting and a dynamically populating sidebar
 - map fading out to the right

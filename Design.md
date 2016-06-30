@@ -1,4 +1,4 @@
-## Color scheme - 
+## Color scheme
 - blue and orange generally. Let brady put in tentative hexadecimal
 
 ## Layout/Design

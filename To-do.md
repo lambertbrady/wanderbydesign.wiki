@@ -4,7 +4,7 @@
 
 
 **Q:** How much of the SA should the map include (all the way up and down? or just up to ecuador and down to patagonia?)?  
-**A:**  All of the following countries: Ecuador, Peru, Chile, Argentina, Uruguay. I think we'll just have to scroll the page to the spot we're at. Since we're starting north in Ecuador this will be an easy thing to add later, once we get more important items figured out.
+**A:**  All of the following countries: Ecuador, Peru, Bolivia, Chile, Argentina, Uruguay. I think we'll just have to scroll the page to the spot we're at. Since we're starting north in Ecuador this will be an easy thing to add later, once we get more important items figured out.
 
 
 **Q:** Do we want a landing page for the blog section if you just click on blog (maybe be able to just scroll down to the full blog post list)?  

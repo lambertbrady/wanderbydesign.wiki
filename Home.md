@@ -14,6 +14,10 @@ Google API key: <please enter this here>
 
 Google JSON editor: [Link](http://googlemaps.github.io/js-samples/styledmaps/wizard/index.html)
 
+Underscores Theme Template: http://underscores.me/
+
+Wordpress Theme codex: https://developer.wordpress.org/themes/basics/
+
 ## Best Practices
 1. Always have a testing branch to push to before merging it with master  
 2. Always include a comment of what is changing with a commit  
